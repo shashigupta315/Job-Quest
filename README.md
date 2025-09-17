@@ -1,54 +1,66 @@
-# JobQuest
+# 💼 JobQuest  
 
-**JobQuest** is a full-stack job portal web application designed for candidates to apply for jobs and recruiters to manage postings. It demonstrates modular backend design, authentication, REST APIs, and real-world UI.
+**JobQuest** is a **modern full-stack job portal application** built for both **candidates** 👩‍💻 and **recruiters** 🧑‍💼. It allows job seekers to discover and apply for opportunities, while recruiters can post, review, and manage applications with ease.  
 
----
-
-## 🔗 Live Demo
-
-👉 [Launch the App](https://job-quest-client.vercel.app/)
+This project demonstrates **modular backend design**, **secure authentication**, **scalable APIs**, and a **professional user interface** — a true real-world web app.  
 
 ---
 
-## 🖼️ Screenshots
-
-![Home Screen](ReadmeImgs/screen-1.png)  
-![Application Dashboard](ReadmeImgs/screen-2.png)  
-![Recruiter Panel](ReadmeImgs/screen-3.png)
+## 🔗 Live Demo  
+🚀 [**Launch JobQuest**](https://job-quest-client.vercel.app/)  
 
 ---
 
-## 🚀 Features
+## 🖼️ Screenshots  
 
-### 👩‍💼 Candidate
-- Browse job listings
-- Apply to jobs
-- Track application status
-
-### 🧑‍💼 Recruiter
-- Post or delete jobs
-- Review and update application statuses
+| Home | Dashboard | Recruiter Panel |  
+|------|-----------|-----------------|  
+| ![Home Screen](ReadmeImgs/screen-1.png) | ![Application Dashboard](ReadmeImgs/screen-2.png) | ![Recruiter Panel](ReadmeImgs/screen-3.png) |  
 
 ---
 
-## ⚙️ Tech Stack
+## ✨ Key Features  
 
-### 🔹 Frontend
-- React
-- TailwindCSS
-- Redux Toolkit & Redux Persist
-- Axios
+### 👩‍💼 For Candidates  
+- 🔍 Browse and filter job listings  
+- 📝 Apply directly to jobs  
+- 📊 Track the status of applications in real-time  
+- 💾 Securely store session data with **Redux Persist**  
 
-### 🔹 Backend
-- Java Spring Boot
-- Spring Security (JWT Auth)
-- Spring Data MongoDB
-- Maven
+### 🧑‍💼 For Recruiters  
+- ➕ Post new job opportunities  
+- ❌ Delete outdated job postings  
+- 🔄 Update and manage candidate application statuses  
+- 📈 View applications in an organized dashboard  
+
+### 🌟 Additional Highlights  
+- 🔐 **JWT-based Authentication** with role-based access  
+- ⚡ Optimized **REST APIs** for smooth frontend-backend communication  
+- 🎨 Clean, responsive UI with **TailwindCSS**  
+- 💾 Scalable backend using **Spring Boot & MongoDB**  
+- 🔄 State management with **Redux Toolkit**  
 
 ---
 
-## 📁 Project Structure
+## ⚙️ Tech Stack  
 
+### 🔹 Frontend  
+- ⚛️ React (Vite)  
+- 🎨 TailwindCSS  
+- 🔄 Redux Toolkit + Redux Persist  
+- 🌐 Axios  
+
+### 🔹 Backend  
+- ☕ Java Spring Boot  
+- 🔐 Spring Security (JWT Auth)  
+- 🗄️ MongoDB (Spring Data)  
+- 🛠️ Maven  
+
+---
+
+## 📂 Project Structure  
+
+```bash
 /jobquestbackend
 ├── controller/
 ├── service/
@@ -63,6 +75,3 @@
 ├── redux/
 ├── utils/
 └── App.jsx
-
-"# Job-Quest" 
-"# Job-Quest" 
